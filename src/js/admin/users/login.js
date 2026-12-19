@@ -47,8 +47,8 @@ const usersLoginForm = {
          * ログインエリア周辺クリック時
          * エンドロールを非表示にする
          */
-        $("#Login").click(() => {
-            this.changeView(false);
+        $("#Login").click(function () {
+            changeView(false);
         });
         /**
          * ログインエリア内側クリック時
